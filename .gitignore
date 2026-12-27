@@ -1,10 +1,25 @@
+# Dependencies & Next.js build output
 node_modules/
 .next/
 out/
+.vercel/
+
+# Environment & logs
 .env*
+*.log
+
+# Python caches
 __pycache__/
 *.pyc
+
+# OS files
 .DS_Store
+
+# Local video renders & temporary scratch (demo video hosted on YouTube)
 submission/*.tmp.*
 submission/demo.mp4
 scripts/_video_tmp/
+
+# Local workspace agent/hackathon notes (kept locally, excluded from public repo)
+GEMINI.md
+HACKATHON_BRIEF.md
