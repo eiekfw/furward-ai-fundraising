@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f7f9f8;
+  --bg-surface: #ffffff;
+  --bg-tint: #eaf2ee;
+  --ink-primary: #12201c;
+  --ink-secondary: #4a5d57;
+  --brand-canopy: #0e4d3b;
+  --brand-canopy-hover: #09382b;
+  --accent-sunburst: #e05a1e;
+  --accent-sunburst-hover: #c34a14;
+  --accent-marigold: #b87404;
+  --accent-teal: #0f6a73;
+  --border-ledger: #d5e1dc;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-pet {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Modern Web Guidance: native <dialog> scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgba(18, 32, 28, 0.58);
+  backdrop-filter: blur(3px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,185 @@
+1
+00:00:00,650 --> 00:00:05,795
+Across Malaysia, puppies get adopted in days, while senior
+pets, injured rescues, and local
+
+2
+00:00:05,835 --> 00:00:10,620
+Kampung dogs wait over a hundred days and drain seventy
+percent of shelter budgets.
+
+3
+00:00:10,900 --> 00:00:15,790
+Meanwhile, thousands of animal lovers in pet-free condos
+want to help, yet cannot adopt.
+
+4
+00:00:16,070 --> 00:00:21,896
+Meet Furward: a zero-GPU predictive fundraising operating
+system built for PetFinder.my.
+
+5
+00:00:22,776 --> 00:00:26,385
+Trained strictly on historical Kaggle PetFinder datasets
+with zero
+
+6
+00:00:26,425 --> 00:00:30,186
+live scraping, Furward scores every rescue directly in the
+browser.
+
+7
+00:00:30,466 --> 00:00:33,920
+Switching donor personas re-ranks overlooked animals in
+real time
+
+8
+00:00:33,960 --> 00:00:37,670
+using Model A's long-stay risk and explainable feature
+attributions.
+
+9
+00:00:37,950 --> 00:00:41,539
+Opening Taro's transparent care ledger reveals Model C's
+contextual
+
+10
+00:00:41,579 --> 00:00:44,721
+bandit tier pick and a two-times community partner match.
+
+11
+00:00:45,001 --> 00:00:49,273
+Completing a sandbox co-foster gift climbs our Malaysian
+Condo Squad leaderboard
+
+12
+00:00:49,313 --> 00:00:53,625
+and generates a zero-API bilingual English and Bahasa
+Malaysia WhatsApp appeal.
+
+13
+00:00:53,905 --> 00:00:57,645
+It renders a downloadable story impact card on HTML5
+Canvas,
+
+14
+00:00:57,685 --> 00:01:02,346
+and tracks every milestone inside the donor's persistent
+Impact Passport.
+
+15
+00:01:03,226 --> 00:01:09,352
+Over in the Photo Uplift Lab, shelters can drop in any
+kennel photo for instant zero-GPU diagnostics.
+
+16
+00:01:09,632 --> 00:01:12,941
+HTML5 Canvas extracts six computer-vision metrics and runs
+
+17
+00:01:12,981 --> 00:01:16,445
+an adaptive dark-coat shadow enhancer right in the
+browser.
+
+18
+00:01:16,725 --> 00:01:19,902
+Dragging the before-and-after slider reveals real
+sharpness and
+
+19
+00:01:19,942 --> 00:01:23,413
+brightness gains that immediately lift Model B's
+Pawpularity score.
+
+20
+00:01:23,693 --> 00:01:27,177
+Combining photo improvements with verified health badges
+lets shelters
+
+21
+00:01:27,217 --> 00:01:30,893
+simulate kennel days saved and extra ringgit raised before
+republishing.
+
+22
+00:01:31,773 --> 00:01:35,283
+For shelter managers, Shelter Command aggregates
+survival-weighted
+
+23
+00:01:35,323 --> 00:01:38,229
+care costs into a live ninety-day cash-flow forecast.
+
+24
+00:01:38,509 --> 00:01:43,851
+Coordinators can score newly rescued intakes in under a
+millisecond and add them directly to the roster.
+
+25
+00:01:44,131 --> 00:01:49,948
+Our prescriptive corporate grant allocator maximizes
+medical milestones unlocked per ringgit—saving over
+
+26
+00:01:49,988 --> 00:01:54,156
+twice as many shelter days as equal splitting—and drops
+the deficit live.
+
+27
+00:01:54,436 --> 00:01:57,787
+Shelters can also batch-score entire CSV rosters locally
+in
+
+28
+00:01:57,827 --> 00:02:01,160
+under a millisecond and export a prioritized triage plan.
+
+29
+00:02:02,040 --> 00:02:07,943
+PetFinder.my can deploy Furward across existing adoption
+pages using a single lightweight embed tag.
+
+30
+00:02:08,223 --> 00:02:12,341
+Testing our live serverless scoring endpoint returns
+long-stay probabilities,
+
+31
+00:02:12,381 --> 00:02:15,999
+risk attributions, and optimal ask tiers in about one
+millisecond.
+
+32
+00:02:16,879 --> 00:02:20,906
+Finally, the ML Observatory verifies full Kaggle
+reproducibility:
+
+33
+00:02:20,946 --> 00:02:24,763
+every checkout updates Model C's online Beta posterior
+live.
+
+34
+00:02:25,043 --> 00:02:28,878
+Our forty-five-kilobyte edge GBDT runs at roughly
+twenty-four cents
+
+35
+00:02:28,918 --> 00:02:33,430
+per thousand monthly users—ninety-nine percent cheaper
+than LLM API wrappers.
+
+36
+00:02:33,710 --> 00:02:38,184
+Our five-fold cross-validation Pareto table and
+visibility-equity audit prove
+
+37
+00:02:38,224 --> 00:02:42,679
+donor exposure shifts directly to senior, dark-coated, and
+Kampung rescues.
+
+38
+00:02:42,959 --> 00:02:47,120
+Open-source under MIT: Furward moves every overlooked
+rescue forward.

@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.env*
+__pycache__/
+*.pyc
+.DS_Store
+submission/*.tmp.*
+submission/demo.mp4
+scripts/_video_tmp/
