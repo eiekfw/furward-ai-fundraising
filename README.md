@@ -1,6 +1,7 @@
 # Furward — AI Predictive Fundraising & Virtual Co-Foster OS for PetFinder.my
 
 > **Submission for PetFinder.my — AI Fur Good (Kaggle Research Hackathon)**  
+> **Live Demo:** https://furward-ai-fundraising.vercel.app | **Demo Video:** https://youtu.be/Bu-1SAPvLf0  
 > **License:** MIT | **Live Scraping Used:** None (100% Kaggle historical datasets + Sandbox shelter data)
 
 ## Overview

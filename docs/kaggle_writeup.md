@@ -2,6 +2,7 @@
 
 **Competition:** PetFinder.my — AI Fur Good (Kaggle Research Hackathon)  
 **License:** MIT Open Source  
+**Live Demo Website:** https://furward-ai-fundraising.vercel.app  
 **GitHub Repository:** https://github.com/eiekfw/furward-ai-fundraising  
 **Demo Video (YouTube, 2m 49s):** https://youtu.be/Bu-1SAPvLf0  
 **Compliance Statement:** Zero live scraping of `PetFinder.my`. All models train strictly on Kaggle's official historical PetFinder datasets (*Adoption Prediction* & *Pawpularity Contest*) paired with clearly labeled Sandbox shelter records and simulated Malaysian payment flows.

@@ -5,10 +5,11 @@
 ---
 
 ## 1. Project Links (Ready to Paste)
+- **Live Demo Website (Public Vercel Production):** https://furward-ai-fundraising.vercel.app
 - **GitHub Repository (MIT Open Source):** https://github.com/eiekfw/furward-ai-fundraising
 - **Demo Video (YouTube, 1080p, 2m 49s):** https://youtu.be/Bu-1SAPvLf0
-- **Live Demo Website:** *(Deploy via Vercel from GitHub repo — see instructions below or paste Vercel URL once live)*
-- **Public Kaggle Notebook:** `notebooks/furward_ml_pipeline.ipynb` (attached in Kaggle Writeup / GitHub)
+- **Live Edge Scoring API Endpoint:** https://furward-ai-fundraising.vercel.app/api/score
+- **Public Kaggle Notebook:** `notebooks/furward_ml_pipeline.ipynb` (attached in Kaggle Writeup & GitHub)
 
 ---
 
